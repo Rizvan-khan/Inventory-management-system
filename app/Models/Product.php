@@ -24,4 +24,8 @@ public function stocks()
         return $this->hasMany(Stock::class);
     }
 
+    public function Order(){
+        return $this->hasMany(Order::class);
+    }
+
 }

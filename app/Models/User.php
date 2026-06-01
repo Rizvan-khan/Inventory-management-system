@@ -19,6 +19,13 @@ class User extends Authenticatable
     use HasFactory, Notifiable, HasApiTokens;
     protected $table = 'users';
 
+
+public function orders()
+    {
+        return $this->hasMany(Order::class);
+    }
+    
+
     /**
      * Get the attributes that should be cast.
      *

@@ -28,6 +28,10 @@ Route::middleware('auth:sanctum', 'admin')->group(function () {
     Route::delete('/products/{id}', [App\Http\Controllers\ProductController::class, 'Destroy']);
     Route::get('/products/search', [ProductController::class, 'Search']);
 
+
+    // order routes
+    Route::post('/orders', [App\Http\Controllers\OrderController::class, 'Store']);
+
 // stock management routes
 
     Route::get('/stocks', [App\Http\Controllers\Stock\StockController::class, 'index']);
